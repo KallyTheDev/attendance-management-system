@@ -1,0 +1,24 @@
+ATTENDANCE MANAGEMENT SYSTEM - WEB VERSION
+
+LOCAL INSTALLATION
+1. Install Python 3.10 or newer.
+2. Open this project folder in Visual Studio Code.
+3. Open Terminal and run: python -m venv venv
+4. Activate the environment:
+   PowerShell: .\venv\Scripts\Activate.ps1
+   macOS/Linux: source venv/bin/activate
+5. Run: pip install -r requirements.txt
+6. Run: python app.py
+7. Open http://127.0.0.1:5000 in your browser.
+
+LOGIN (LOCAL TESTING ONLY)
+Username: admin
+Password: admin123
+
+The application creates its local SQLite database automatically. The supplied sample student and attendance entries are inserted on first run.
+
+ONLINE HOSTING
+Use a free Python web host such as Render and connect an external PostgreSQL database. Configure DATABASE_URL, SECRET_KEY and ADMIN_PASSWORD as environment variables. Build command: pip install -r requirements.txt. Start command: gunicorn app:app.
+
+IMPORTANT
+Change the default admin password before making the application public. Render's local free-service filesystem is temporary, so do not use local SQLite for live online records. Use a persistent external PostgreSQL database.
